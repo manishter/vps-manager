@@ -1,0 +1,12 @@
+dist/
+build/
+*.spec
+__pycache__/
+*.key
+*.pem
+*.ppk
+id_rsa*
+id_ed25519*
+servers.json
+snippets.json
+error.log
